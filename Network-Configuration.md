@@ -12,12 +12,9 @@ and write down this IP address:
 ![your network IP](http://pierredepaz.net/click-network-1.png)
 
 2. Copy and paste that IP address in the following locations:
-
-
-**line 1 on:
-* controller.js
-* listener.js
-* listener-2.js**
+* controller.js (line 1)
+* listener.js (line 1)
+* listener-2.js (line 1)
 
 `var socket = io.connect('localhost');`
 
